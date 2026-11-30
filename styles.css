@@ -147,3 +147,15 @@ a:hover {
   color: #0b57d0;
   text-decoration: none;
 }
+
+/* Stack photo above text on narrow/phone screens */
+@media (max-width: 650px) {
+  .imageflex {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .imageflexphoto {
+    max-width: 220px;
+  }
+}
