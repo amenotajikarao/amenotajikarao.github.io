@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+  color: #222222;
+  background-color: #fafafa;
+}
+
+/* Header & Navigation */
+#site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e2e2;
+  padding: 1rem 1.5rem;
+}
+
+.nav-wrapper {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.site-title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #111111;
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.site-nav a {
+  color: #444444;
+  text-decoration: none;
+  font-size: 0.98rem;
+}
+
+.site-nav a:hover {
+  color: #0b57d0;
+  text-decoration: underline;
+}
+
+/* Main Content Container */
+.container {
+  max-width: 860px;
+  margin: 2.5rem auto;
+  padding: 0 1.5rem;
+}
+
+.email {
+  text-align: center;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  color: #555555;
+  margin-bottom: 2rem;
+}
+
+/* Side-by-Side Photo & Bio */
+.imageflex {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.imageflexphoto {
+  flex: 0 0 210px;
+}
+
+.imageflexphoto img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  border: 1px solid #e0e0e0;
+}
+
+.imageflexcontent {
+  flex: 1;
+  text-align: left;
+}
+
+.imageflexcontent p:first-child {
+  margin-top: 0;
+}
+
+a {
+  color: #0b57d0;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Stack photo above text on narrow/phone screens */
+@media (max-width: 650px) {
+  .imageflex {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .imageflexphoto {
+    max-width: 220px;
+  }
+}
