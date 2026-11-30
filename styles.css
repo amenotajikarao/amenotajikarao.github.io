@@ -159,3 +159,22 @@ a:hover {
     max-width: 220px;
   }
 }
+
+.artwork-figure {
+  margin: 0;
+}
+
+.artwork-caption {
+  margin-top: 0.45rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.artwork-caption a {
+  color: #777777;
+}
+
+.artwork-caption a:hover {
+  color: #555555;
+  text-decoration: underline;
+}
