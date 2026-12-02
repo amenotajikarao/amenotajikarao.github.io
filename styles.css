@@ -54,6 +54,11 @@ body {
   text-decoration: underline;
 }
 
+.site-nav a.active {
+  color: #111111;
+  font-weight: 700;
+}
+
 /* Main Content Container */
 .container {
   flex: 1;
