@@ -5,15 +5,21 @@ document.addEventListener("DOMContentLoaded", () => {
       <div class="nav-wrapper">
         <a class="site-title" href="./index.html">Joshua Ellebracht</a>
         <nav class="site-nav">
-          <a href="./index.html">About</a>
-          <a href="./research.html">Research</a>
-          <a href="./notes.html">Notes</a>
+          <a href="./index.html">Home</a>
+          <a href="./about.html">About Me</a>
           <a href="./teaching.html">Teaching</a>
-          <a href="./cv.html">CV</a>
-          <a href="./activities.html">Activities</a>
         </nav>
       </div>
     `;
+
+    const currentPage = window.location.pathname.split("/").pop() || "index.html";
+    header.querySelectorAll(".site-nav a").forEach((link) => {
+      const targetPage = link.getAttribute("href").split("/").pop();
+      if (targetPage === currentPage) {
+        link.classList.add("active");
+        link.setAttribute("aria-current", "page");
+      }
+    });
   }
 
   const footer = document.getElementById("site-footer");
