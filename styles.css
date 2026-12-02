@@ -74,7 +74,8 @@ body {
 }
 
 .email:hover {
-  color: #4e1e9d
+  color: #4e1e9d;
+}
 
 /* Side-by-Side Photo & Bio */
 .imageflex {
