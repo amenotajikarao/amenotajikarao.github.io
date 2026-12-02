@@ -73,10 +73,6 @@ body {
   margin-bottom: 2rem;
 }
 
-.email:hover {
-  color: #4e1e9d;
-}
-
 /* Side-by-Side Photo & Bio */
 .imageflex {
   display: flex;
