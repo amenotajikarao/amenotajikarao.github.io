@@ -50,7 +50,8 @@ body {
 }
 
 .site-nav a:hover {
-  color: #0b57d0;
+  color: #481799;
+  text-decoration: none;
 }
 
 .site-nav a.active {
