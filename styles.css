@@ -45,13 +45,11 @@ body {
 
 .site-nav a {
   color: #444444;
-  text-decoration: none;
   font-size: 0.98rem;
 }
 
 .site-nav a:hover {
   color: #481799;
-  text-decoration: none;
 }
 
 .site-nav a.active {
@@ -109,7 +107,7 @@ a {
 }
 
 a:hover {
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 /* Footer */
@@ -151,7 +149,6 @@ a:hover {
 
 .footer-icons a:hover {
   color: #0b57d0;
-  text-decoration: none;
 }
 
 /* Stack photo above text on narrow/phone screens */
@@ -194,5 +191,4 @@ a:hover {
 
 .artwork-caption a:hover {
   color: #555555;
-  text-decoration: underline;
 }
